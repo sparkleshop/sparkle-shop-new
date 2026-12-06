@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+@source '../js/**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@layer base {
+    body { background: radial-gradient(ellipse at 14% 0%, #3d3185 0, transparent 35%), radial-gradient(ellipse at 88% 22%, #263e80 0, transparent 34%), linear-gradient(145deg, #080d22, #11152f 58%, #17112e); background-attachment: fixed; }
+    label { display: grid; gap: .45rem; color: #f8faff; font-size: .9rem; font-weight: 600; }
+}
+
+@layer components {
+    .glass-card { border: 1px solid rgb(220 228 255 / 18%); background: rgb(20 27 57 / 78%); box-shadow: 0 18px 55px rgb(3 7 20 / 28%), inset 0 1px rgb(255 255 255 / 5%); backdrop-filter: blur(18px); border-radius: 1.25rem; }
+    .site-header { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid rgb(220 228 255 / 13%); background: rgb(9 13 34 / 78%); backdrop-filter: blur(20px); }
+    .logo-mark { display: grid; width: 2.5rem; height: 2.5rem; place-items: center; border-radius: .85rem; color: white; background: linear-gradient(135deg, #a78bfa, #6366f1); box-shadow: 0 0 24px rgb(139 92 246 / 45%); }
+    .nav-link { color: #f4f5ff; transition: color .2s ease; }
+    .nav-link:hover { color: #c4b5fd; }
+    .cart-count { display: inline-grid; min-width: 1.35rem; height: 1.35rem; margin-left: .15rem; place-items: center; border-radius: 999px; background: #8b5cf6; color: white; font-size: .72rem; font-weight: 700; }
+    .eyebrow { color: #c4b5fd; font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .button-primary, .button-secondary, .button-whatsapp { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border: 1px solid rgb(255 255 255 / 18%); border-radius: .8rem; padding: .72rem 1rem; color: white; font-weight: 700; transition: transform .18s ease, filter .18s ease; }
+    .button-primary { background: linear-gradient(115deg, #7c3aed, #4f46e5); box-shadow: 0 8px 28px rgb(99 102 241 / 25%); }
+    .button-secondary { background: rgb(255 255 255 / 9%); }
+    .button-whatsapp { background: linear-gradient(115deg, #15803d, #047857); }
+    .button-primary:hover, .button-secondary:hover, .button-whatsapp:hover { transform: translateY(-1px); filter: brightness(1.12); }
+    .field { width: 100%; min-height: 2.8rem; border: 1px solid rgb(220 228 255 / 25%); border-radius: .75rem; background: rgb(7 12 31 / 65%); padding: .65rem .8rem; color: #fff; outline: none; }
+    .field:focus { border-color: #a78bfa; box-shadow: 0 0 0 3px rgb(139 92 246 / 22%); }
+    .field::placeholder { color: #cbd5e1; }
+    .field option { background: #121831; color: white; }
+    .category-pill, .status-pill { display: inline-flex; align-items: center; border: 1px solid rgb(220 228 255 / 24%); border-radius: 999px; background: rgb(255 255 255 / 8%); padding: .55rem 1rem; color: #f8faff; font-size: .875rem; font-weight: 700; }
+    .category-pill:hover { background: rgb(139 92 246 / 32%); }
+    .status-pill { background: rgb(245 158 11 / 20%); color: #fef3c7; }
+    .status-done { background: rgb(16 185 129 / 20%); color: #d1fae5; }
+    .product-art { display: grid; aspect-ratio: 1 / .82; place-items: center; overflow: hidden; background: radial-gradient(circle at 50% 35%, rgb(196 181 253 / 30%), transparent 45%), linear-gradient(145deg, rgb(96 67 161 / 38%), rgb(30 61 112 / 48%)); }
+    .placeholder-sparkle { display: grid; width: 3.5rem; height: 3.5rem; place-items: center; border: 1px solid rgb(255 255 255 / 25%); border-radius: 1.2rem; background: rgb(255 255 255 / 9%); color: #ddd6fe; font-size: 2rem; box-shadow: 0 0 35px rgb(167 139 250 / 28%); }
+    .product-card { transition: transform .2s ease, border-color .2s ease; }
+    .product-card:hover { transform: translateY(-3px); border-color: rgb(196 181 253 / 45%); }
+    .quantity-button { display: grid; width: 2rem; height: 2rem; place-items: center; border: 1px solid rgb(220 228 255 / 25%); border-radius: .55rem; background: rgb(255 255 255 / 8%); color: white; }
+    .welcome-backdrop { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; overflow-y: auto; background: rgb(3 6 20 / 76%); padding: 1rem; backdrop-filter: blur(8px); }
+}
